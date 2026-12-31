@@ -1,0 +1,4 @@
+# Environment variables & secrets (CRITICAL)
+.env
+.env.*
+!.env.example

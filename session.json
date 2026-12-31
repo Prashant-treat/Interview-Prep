@@ -1,0 +1,32 @@
+[
+  {
+    "_id": {"$oid": "676a20000000000000000001"},
+    "user": {"$oid":"6b2bfdc6574e7ab696e7ec6e"},
+    "role": "Full Stack Developer",
+    "experience": "2 Years",
+    "topicsToFocus": "JavaScript, React, Node.js, MongoDB",
+    "description": "Preparing for a full-stack developer technical interview.",
+    "questions": [
+      {"$oid":"676a30000000000000000001"},
+      {"$oid":"676a30000000000000000002"},
+      {"$oid":"676a30000000000000000003"}
+    ],
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid":"676a20000000000000000002"},
+    "user": {"$oid":"6b2bfdc6574e7ab696e7ec6e"},
+    "role": "Backend Developer",
+    "experience": "1 Year",
+    "topicsToFocus": "Node.js, Express.js, REST APIs, SQL",
+    "description": "Preparing for a backend developer interview.",
+    "questions": [
+      {"$oid":"676a30000000000000000004"},
+      {"$oid":"676a30000000000000000005"},
+      {"$oid":"676a30000000000000000006"}
+    ],
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  }
+]

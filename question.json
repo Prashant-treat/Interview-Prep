@@ -1,0 +1,62 @@
+[
+  {
+    "_id": {"$oid":"676a30000000000000000001"},
+    "session": {"$oid":"676a20000000000000000001"},
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a high-level programming language used to build interactive web applications.",
+    "note": "Understand JavaScript fundamentals.",
+    "isPinned": true,
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid":"676a30000000000000000002"},
+    "session": {"$oid":"676a20000000000000000001"},
+    "question": "What is the Virtual DOM in React?",
+    "answer": "The Virtual DOM is a lightweight representation of the real DOM that React uses to optimize UI updates.",
+    "note": "Explain reconciliation and rendering.",
+    "isPinned": false,
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid":"676a30000000000000000003"},
+    "session": {"$oid":"676a20000000000000000001"},
+    "question": "What is MongoDB?",
+    "answer": "MongoDB is a NoSQL document-oriented database that stores data in BSON format.",
+    "note": "Compare SQL and NoSQL databases.",
+    "isPinned": false,
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid":"676a30000000000000000004"},
+    "session": {"$oid":"676a20000000000000000002"},
+    "question": "What is middleware in Express.js?",
+    "answer": "Middleware functions have access to the request, response, and next function in the Express request-response cycle.",
+    "note": "Understand application-level and router-level middleware.",
+    "isPinned": true,
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid":"676a30000000000000000005"},
+    "session": {"$oid":"676a20000000000000000002"},
+    "question": "What is a REST API?",
+    "answer": "A REST API is an architectural style for designing networked applications using HTTP methods and resources.",
+    "note": "Know GET, POST, PUT, PATCH, and DELETE.",
+    "isPinned": false,
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  },
+  {
+    "_id": {"$oid":"676a30000000000000000006"},
+    "session": {"$oid":"676a20000000000000000002"},
+    "question": "What is the difference between SQL and NoSQL?",
+    "answer": "SQL databases use structured relational tables, while NoSQL databases support flexible data models such as documents and key-value pairs.",
+    "note": "Prepare examples of both database types.",
+    "isPinned": false,
+    "createdAt": {"$date":"2026-12-26T10:00:00.000Z"},
+    "updatedAt": {"$date":"2026-12-26T10:00:00.000Z"}
+  }
+]
